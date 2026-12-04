@@ -1,6 +1,10 @@
-# Dakota Justus
+---
+layout: page
+title: "Projects"
+permalink: /projects/
+theme: jekyll-theme-hacker
+----
 
-The epicenter of all that I have worked on.
 
 ## Projects
 
