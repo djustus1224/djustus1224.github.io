@@ -11,7 +11,7 @@ theme: jekyll-theme-hacker
 ### Project G
 
 PROJECT G — Survival Horror Game  
-PROJECT G is a survival horror experience set in an abandoned biotech labyrinth created as part of the Jamsepticeye game jam hosted by Jacksepticeye and DuckyDev.
+PROJECT G is a survival horror experience set in an abandoned biotech labyrinth created as part of the Jamsepticeye game jam hosted by Jacksepticeye and DuckyDev.  
 Roles - Head Programmer and Level Designer
 <div class="project-gallery">
   <figure>
@@ -77,7 +77,7 @@ background-color: #111;
 ### Bit Battle
 
 Bit Battle — 8-bit Card Game  
-Bit Battle is a short, quick-paced card game with custom pixel sprite art done by yours truly!
+Bit Battle is a short, quick-paced card game with custom pixel sprite art done by yours truly!  
 Roles - Everything shown here was made by me including design choices.
 
 > This is meant to be a short display of sprite creation capabilities. 
@@ -129,7 +129,7 @@ background-color: #111;
 ### Traversal Landscape
 
 Traversal Landscape — A Desolate Land  
-This Traversal Landscape project was created to demonstrate knowledge and of level and puzzle design, specifically within Unreal Engine 5.
+This Traversal Landscape project was created to demonstrate knowledge and of level and puzzle design, specifically within Unreal Engine 5.  
 Roles - Level and Puzzle design within UE5
 
 <div class="project-gallery">
@@ -193,7 +193,7 @@ background-color: #111;
 ### Poppy Playtime Whitebox
 
 Playtime Whitebox — Mimicry is Flattery 
-This Poppy Playtime Whitebox is meant to demonstrate the ability to create areas and levels via references - whether that be from real life or other video games. (Note, a whitebox is used in level protoytyping and often times looks a bit crude, and is used primarily for idea exploration.)
+This Poppy Playtime Whitebox is meant to demonstrate the ability to create areas and levels via references - whether that be from real life or other video games. (Note, a whitebox is used in level protoytyping and often times looks a bit crude, and is used primarily for idea exploration.)  
 Roles - Level/Whitebox Designer
 <div class="project-gallery">
   <figure>
@@ -260,7 +260,7 @@ background-color: #111;
 ### Central Firmament
 
 Central Firmament — Space Extraction  
-Central Firmament was created by me and a small group of fellow students, with all of the map and models (save the enemy/player model, which was a prefab) being created by me.
+Central Firmament was created by me and a small group of fellow students, with all of the map and models (save the enemy/player model, which was a prefab) being created by me.  
 Roles - Head Model/Level Designer
 
 <div class="project-gallery">
@@ -324,7 +324,7 @@ background-color: #111;
 ### Commander Cosmo Character Model
 
 Cosmo Character — Basic HUmanoid Model  
-Commander Cosmo is a demonstration of creating low poly. humanoid characters for video game use.
+Commander Cosmo is a demonstration of creating low poly. humanoid characters for video game use.  
 Roles - Modeler
 
 <div class="project-gallery">
