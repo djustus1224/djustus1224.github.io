@@ -123,7 +123,8 @@ background-color: #111;
   font-size: 0.9rem;
   color: #aaa;
 }
-</style>
+</style>  
+**Tags:** `Photoshop` `Steam Workshop`  
 [Find it on Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3480712394)
 
 ### Traversal Landscape
@@ -186,7 +187,8 @@ background-color: #111;
   font-size: 0.9rem;
   color: #aaa;
 }
-</style>
+</style>  
+**Tags:** `Unreal Engine 5` `UE5 Modeling Mode` `UE5 Blueprinting`
 
 [GitHub Repo](https://github.com/djustus1224/Traversal-Project-UE5)
 
@@ -255,7 +257,8 @@ background-color: #111;
   font-size: 0.9rem;
   color: #aaa;
 }
-</style>
+</style>  
+**Tags:** `Unreal Engine 5` `UE5 Modeling Mode`
 
 ### Central Firmament
 
@@ -317,7 +320,8 @@ background-color: #111;
   font-size: 0.9rem;
   color: #aaa;
 }
-</style>
+</style>  
+**Tags:** `Unreal Engine 5` `UE5 Modeling Mode`
 
 [GitHub Repo](https://github.com/connoryesukaitis-cmd/Central_Firmament)
 
@@ -363,5 +367,6 @@ background-color: #111;
   font-size: 0.9rem;
   color: #aaa;
 }
-</style>
+</style>  
+**Tags:** `3DS Max` `Photoshop`
 
