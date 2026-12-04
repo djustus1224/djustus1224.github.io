@@ -1,5 +1,5 @@
 ---
-layout: page
+layout: default
 title: "Contact Me"
 permalink: /contact-info/
 theme: jekyll-theme-hacker
