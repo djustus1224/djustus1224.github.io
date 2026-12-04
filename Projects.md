@@ -3,7 +3,7 @@ layout: page
 title: "Projects"
 permalink: /projects/
 theme: jekyll-theme-hacker
-----
+---
 [Home](/) | [Projects](/projects/) | [Contact Info](/contact-info/)
 
 ## Projects
