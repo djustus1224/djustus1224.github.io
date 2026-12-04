@@ -1,7 +1,7 @@
 ---
 layout: page
 title: "About Me"
-permalink: /about/
+permalink: /
 theme: jekyll-theme-hacker
 ---
 
