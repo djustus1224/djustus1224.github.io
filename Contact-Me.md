@@ -14,7 +14,7 @@ For any and all queries, please email me at djustus1224@gmail.com, or submit a Q
 
 <p>Send me a message using the form below.</p>
 
-<form action="(https://formspree.io/f/xaejwkja)" method="POST">
+<form action="https://formspree.io/f/xaejwkja" method="POST">
   <label>
     Your name
     <input type="text" name="name" required>
