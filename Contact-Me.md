@@ -20,15 +20,18 @@ For any and all queries, please email me at djustus1224@gmail.com, or submit a Q
     <input type="text" name="name" required>
   </label>
 
+
   <label>
     Your email
     <input type="email" name="email" required>
   </label>
 
+
   <label>
     Message
     <textarea name="message" rows="6" required></textarea>
   </label>
+
 
   <button type="submit">Send message</button>
 </form>
